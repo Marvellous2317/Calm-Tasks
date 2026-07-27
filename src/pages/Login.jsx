@@ -114,14 +114,14 @@ export const Login = () => {
           />
 
           <div className="flex items-center justify-between text-xs pt-1">
-            <Checkbox
+            {/* <Checkbox
               id="remember"
               name="rememberMe"
               checked={formData.rememberMe}
               onChange={handleChange}
             >
               Remember me
-            </Checkbox>
+            </Checkbox> */}
             <a
               href="#forgot"
               onClick={(e) => {

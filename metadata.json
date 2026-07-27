@@ -1,0 +1,6 @@
+{
+  "name": "CalmTasks",
+  "description": "Clarity and focus for your daily rhythm. Minimalist task management app with seamless organization, categories, priority tracking, and calm aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
